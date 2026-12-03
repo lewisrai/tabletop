@@ -1,0 +1,6 @@
+[submodule "vendor/enet"]
+	path = vendor/enet
+	url = https://github.com/zpl-c/enet
+[submodule "vendor/raylib"]
+	path = vendor/raylib
+	url = https://github.com/raysan5/raylib
